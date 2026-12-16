@@ -1,0 +1,5 @@
+INFO | Dastur ishga tushdi
+ERROR | Fayl topilmadi
+INFO | Foydalanuvchi qayta urinmoqda
+WARNING | Ikkinchi urinish
+ERROR | Faylni o‘qib bo‘lmadi
