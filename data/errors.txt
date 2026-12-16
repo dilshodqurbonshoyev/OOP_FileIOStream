@@ -1,2 +1,0 @@
-ERROR | Fayl topilmadi
-ERROR | Faylni o‘qib bo‘lmadi
